@@ -1,0 +1,19 @@
+{
+  "Id": "188c431f-2778-446a-a101-961524cb355f",
+  "TriggerKeywords": [
+    "desearch"
+  ],
+  "Name": "Desearch",
+  "Description": "Search the web and open ranked sources with matching passages.",
+  "Author": "Desearch",
+  "Version": "0.1.0",
+  "MinWoxVersion": "2.5.1",
+  "Runtime": "nodejs",
+  "Website": "https://www.desearch.ai/",
+  "Entry": "index.js",
+  "Icon": "relative:images/desearch.png",
+  "SupportedOS": [
+    "darwin",
+    "linux"
+  ]
+}
