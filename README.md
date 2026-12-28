@@ -6,7 +6,7 @@ Search the web from Wox, read matching passages, and open sources in your defaul
 
 Use [Wox 2.5.1 or later](https://github.com/Wox-launcher/Wox/releases/tag/v2.5.1) on macOS or Linux with Node.js 20.18.1 or later. In Wox, open **Settings → Plugins → Runtime Settings** to verify the Node.js version or set the path to its executable. On Linux, `xdg-open` must be installed at `/usr/bin/xdg-open`.
 
-Get your API key from [Desearch Console](https://console.desearch.ai/). Quit Wox completely from its menu so that its next process inherits the key. On macOS, run this in Terminal and enter the key at the hidden prompt.
+Get your API key from [Desearch Console](https://console.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-wox). Quit Wox completely from its menu so that its next process inherits the key. On macOS, run this in Terminal and enter the key at the hidden prompt.
 
 ```sh
 bash -c '
@@ -33,11 +33,11 @@ open "$PWD/wox.plugin.desearch.wox"
 2. Press Enter on **Search Desearch** to send the query.
 3. Select a result and press Enter on **Open source** to open its website.
 
-Each submitted search sends its text and your API key to the [Desearch Search API](https://www.desearch.ai/docs/guide/apis/search-api) over HTTPS. The plugin requests up to 10 web results in fast mode. Each submission is subject to the [API pricing](https://www.desearch.ai/pricing). Typing alone sends no request. The plugin keeps results in memory and stores no key. Wox can retain your launcher query in its own history. Opening a result visits the source website directly. Review the [Desearch privacy policy](https://www.desearch.ai/privacy).
+Each submitted search sends its text and your API key to the [Desearch Search API](https://www.desearch.ai/docs/guide/apis/search-api?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-wox) over HTTPS. The plugin requests up to 10 web results in fast mode. Each submission is subject to the [API pricing](https://www.desearch.ai/pricing?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-wox). Typing alone sends no request. The plugin keeps results in memory and stores no key. Wox can retain your launcher query in its own history. Opening a result visits the source website directly. Review the [Desearch privacy policy](https://www.desearch.ai/privacy?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-wox).
 
 ## Uninstall and remove the key
 
-In Wox, type `wpm uninstall Desearch`, select Desearch, and confirm removal. Quit Wox completely to clear the inherited key. Manage or revoke the key in Desearch Console. For help, visit [Desearch Support](https://www.desearch.ai/contact).
+In Wox, type `wpm uninstall Desearch`, select Desearch, and confirm removal. Quit Wox completely to clear the inherited key. Manage or revoke the key in Desearch Console. For help, visit [Desearch Support](https://www.desearch.ai/contact?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-wox).
 
 On Linux, Wox needs `gio` or `trash-put` to move the plugin to the system trash.
 
